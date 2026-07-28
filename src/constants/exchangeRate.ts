@@ -1,8 +1,8 @@
 import type { RateType } from "../types/exchangeRate";
 
 export const RATE_TYPE_TABS: { type: RateType; label: string }[] = [
-  { type: "buy", label: "Compra" },
-  { type: "sell", label: "Venta" },
+  { type: "buy", label: "Dólar compra" },
+  { type: "sell", label: "Dólar venta" },
 ];
 
 export const CURRENCY_BY_RATE_TYPE: Record<
@@ -14,13 +14,13 @@ export const CURRENCY_BY_RATE_TYPE: Record<
   }
 > = {
   buy: {
-    send: "USD",
-    receive: "PEN",
+    send: "Dólares",
+    receive: "Soles",
     receiveSymbol: "S/",
   },
   sell: {
-    send: "PEN",
-    receive: "USD",
+    send: "Soles",
+    receive: "Dólares",
     receiveSymbol: "$",
   },
 };

@@ -13,7 +13,7 @@ export const RateTabs = ({ buy, sell, rateType, onChange }: RateTabsProps) => {
   const values: Record<RateType, number> = { buy, sell };
 
   return (
-    <div className="flex gap-1 bg-slate-200 rounded-lg p-1 ">
+    <div className="flex border-b border-[#E7E7ED] px-4 pt-4">
       {RATE_TYPE_TABS.map(({ type, label }) => {
         const isActive = rateType === type;
 
@@ -22,14 +22,14 @@ export const RateTabs = ({ buy, sell, rateType, onChange }: RateTabsProps) => {
             key={type}
             type="button"
             onClick={() => onChange(type)}
-            className={`flex-1 rounded-lg px-4 py-2 text-center cursor-pointer hover:bg-white ${
-              isActive ? "bg-white" : ""
+            className={`flex-1 px-4 py-2 text-center cursor-pointer ${
+              isActive
+                ? "text-[#6e46e6] border-b border-[#6e46e6]"
+                : "text-gray-500"
             }`}
           >
-            <p className="text-xs font-medium text-slate-500">{label}</p>
-            <p className="text-sm font-bold text-slate-900">
-              S/ {values[type]}
-            </p>
+            <p className="text-xs font-medium">{label}</p>
+            <p className="text-sm font-bold">S/ {values[type]}</p>
           </button>
         );
       })}

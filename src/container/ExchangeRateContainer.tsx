@@ -1,8 +1,7 @@
-import { useState } from "react";
+import React, { useState } from "react";
 import { useAppSelector } from "../redux/hooks";
 import { RateTabs } from "../components/RateTabs";
 import { RateInputs } from "../components/RateInputs";
-import { RateHeader } from "../components/RateHeader";
 import { useExchangeRate } from "../hooks/useExchangeRate";
 
 export const ExchangeRateContainer = () => {
@@ -34,9 +33,16 @@ export const ExchangeRateContainer = () => {
   };
 
   return (
-    <div className="w-full max-w-sm rounded-2xl bg-white p-4">
-      <div className="flex flex-col gap-4">
-        <RateHeader />
+    <div className="flex flex-col gap-8 w-full md:flex-row md:items-center md:justify-center md:gap-40">
+      <div className="flex flex-col gap-3 max-w-[213px] mx-auto md:max-w-[342px] md:mx-0">
+        <p className="font-medium text-2xl leading-[105%] tracking-normal text-center text-white md:text-5xl md:text-left">
+          El mejor tipo de cambio
+        </p>
+        <p className="font-normal text-sm leading-none tracking-normal text-center text-white md:text-2xl md:text-left">
+          para cambiar dólares y soles online en Perú
+        </p>
+      </div>
+      <div className="bg-white rounded-2xl w-full md:max-w-[386px]">
         <RateTabs
           buy={data.purchase_price}
           sell={data.sale_price}
