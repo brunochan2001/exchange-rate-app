@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { useAppSelector } from "../redux/hooks";
 import { RateTabs } from "../components/RateTabs";
 import { RateInputs } from "../components/RateInputs";

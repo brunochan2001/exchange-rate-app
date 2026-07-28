@@ -2,6 +2,10 @@
 
 Aplicación web para realizar cotizaciones de cambio entre dólares y soles peruanos (USD/PEN).
 
+Desplegado en Netlify: https://exchange-rate-app-2026.netlify.app/
+
+![Currency Exchange App](https://i.postimg.cc/hvr8D23M/Screenshot-2026-07-28-182532.png)
+
 ## Notas de desarrollo
 
 ### Organización de tareas
