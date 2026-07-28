@@ -1,13 +1,15 @@
 import { useState } from "react";
+import { useAppSelector } from "../redux/hooks";
 import { RateTabs } from "../components/RateTabs";
 import { RateInputs } from "../components/RateInputs";
 import { RateHeader } from "../components/RateHeader";
 import { useExchangeRate } from "../hooks/useExchangeRate";
 
 export const ExchangeRateContainer = () => {
-  const [rateType, setRateType] = useState<"buy" | "sell">("buy");
+  useExchangeRate(); // inicia el listener y llena el store
 
-  const { data, loading } = useExchangeRate();
+  const [rateType, setRateType] = useState<"buy" | "sell">("buy");
+  const { data, loading } = useAppSelector((state) => state.exchangeRate);
 
   if (loading) {
     return (
